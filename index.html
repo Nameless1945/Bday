@@ -656,7 +656,7 @@
                     <path d="M45 60 h6 l-3 4 z" fill="#2a2020"/>
                 </svg>
                 <b id="hubCatName">Your cat</b>
-                <small>Visit him in his room and give him a pet</small>
+                <small>Visit your cat in the room and give it a pet</small>
             </button>
         </div>
     </section>
@@ -1848,7 +1848,7 @@
             if (!catLanded || catInspecting || !cat3D || state !== "more" || !petPage.classList.contains("show")) return;
             catInspecting = true;
             playSound("meow");
-            catCaption.textContent = petTagName.textContent || savedName() || "Your new friend";
+            catCaption.textContent = petTagName.textContent || savedName() || "Your new friend! (Mabait 'yan parang ako lang)";
             petPage.classList.add("inspecting");                  // the page blurs, the cat flies to the middle
             cat3D.startInspect();
             catLater(() => {
@@ -2002,7 +2002,7 @@
             roomPage.setAttribute("aria-hidden", "false");
             roomPage.classList.add("show");
             if (cat3D) cat3D.room.enter(roomBounds());
-            roomHint.textContent = window.matchMedia("(hover: hover)").matches ? "Click the cat to pet him" : "Tap the cat to pet him";
+            roomHint.textContent = window.matchMedia("(hover: hover)").matches ? "Click the cat to pet it" : "Tap the cat to pet it";
             roomHint.classList.add("show");
         }
 
